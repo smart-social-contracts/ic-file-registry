@@ -1,5 +1,8 @@
 # IC File Registry
 
+> **Archived, 22 Dec 2026.** This repository is no longer maintained and has no releases. Its successor is
+> [file-registry](https://github.com/smart-social-contracts/file-registry), the registry Casals and Realms GOS use.
+
 General-purpose on-chain file storage for the Internet Computer.
 
 Stores arbitrary files (extensions, WASMs, codex scripts, frontend assets) indexed by `(namespace, path)` with:
